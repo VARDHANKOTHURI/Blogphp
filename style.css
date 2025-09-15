@@ -1,0 +1,102 @@
+/* body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+ input, button {
+    padding: 8px;
+    margin: 5px 0;
+}
+.pagination a {
+    margin: 0 5px;
+    text-decoration: none;
+}  */
+
+/* style.css */
+
+/* General page styling */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #ffffff;
+}
+
+/* Links */
+a {
+  color: #64b5f6;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+}
+
+nav span {
+  margin-left: auto;
+}
+
+/* Forms */
+form {
+  margin-top: 15px;
+}
+
+input[type="text"],
+input[type="password"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #333;
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #1f6feb;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #388bfd;
+}
+
+/* Post content */
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 15px 0;
+}
+
+.pagination a {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border-radius: 4px;
+  margin-right: 5px;
+}
+
+.pagination a:hover {
+  background-color: #333;
+}
